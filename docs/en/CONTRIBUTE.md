@@ -503,6 +503,18 @@ Regardless of your professional background or geographic location, your experien
 
 **[Explore the Ecosystem Organization on GitHub](https://github.com/mvg-ai-governance)**
 
+## 13. Contact for Collaboration and Cooperation
+
+Professionals, researchers, educational institutions,
+and others interested in proposing collaboration,
+institutional cooperation, or participation in ecosystem
+initiatives may contact its founder and coordinator directly.
+
+**Paulo Henrique do Espírito Santo Silva**
+
+- Email: [phessilva@gmail.com](mailto:phessilva@gmail.com)
+- [Professional LinkedIn Profile](https://www.linkedin.com/in/paulo-henrique-80477644/)
+
 ---
 
 **Artificial intelligence agent governance is a collective challenge. Its evolution depends on the ability to share knowledge, integrate professional expertise, and develop solutions that preserve human and institutional accountability.**
