@@ -245,9 +245,10 @@ contribute to its evolution.
 
 | Channel | Address |
 |---|---|
+| Email | [phessilva@gmail.com](mailto:phessilva@gmail.com) |
+| LinkedIn | [Professional profile](https://www.linkedin.com/in/paulo-henrique-80477644/) |
 | ORCID | [0009-0008-3097-1656](https://orcid.org/0009-0008-3097-1656) |
 | Academia.edu | [Paulo Henrique do Espírito Santo Silva](https://independentresearcher.academia.edu/PAULOHENRIQUE) |
-| LinkedIn | [Professional profile](https://www.linkedin.com/in/paulo-henrique-80477644/) |
 | GitHub | [phessilva](https://github.com/phessilva/) |
 | Professional portfolio | [P2 Consultoria Brasil](https://www.p2consultoria.com.br/) |
 
