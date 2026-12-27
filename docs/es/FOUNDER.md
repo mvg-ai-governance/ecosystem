@@ -262,9 +262,10 @@ legítimamente a su evolución.
 
 | Canal | Dirección |
 |---|---|
+| Correo electrónico | [phessilva@gmail.com](mailto:phessilva@gmail.com) |
+| LinkedIn | [Perfil profesional](https://www.linkedin.com/in/paulo-henrique-80477644/) |
 | ORCID | [0009-0008-3097-1656](https://orcid.org/0009-0008-3097-1656) |
 | Academia.edu | [Paulo Henrique do Espírito Santo Silva](https://independentresearcher.academia.edu/PAULOHENRIQUE) |
-| LinkedIn | [Perfil profesional](https://www.linkedin.com/in/paulo-henrique-80477644/) |
 | GitHub | [phessilva](https://github.com/phessilva/) |
 | Portafolio profesional | [P2 Consultoria Brasil](https://www.p2consultoria.com.br/) |
 
