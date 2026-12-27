@@ -142,6 +142,22 @@ El alcance, el presupuesto, los entregables, las responsabilidades y las condici
 
 La ejecución de los proyectos estará condicionada a la disponibilidad efectiva de los recursos financieros necesarios.
 
+### 5.1. Contacto para patrocinios y financiación
+
+Empresas, gobiernos, fundaciones, instituciones financieras
+y otras organizaciones interesadas en patrocinar o financiar
+el ecosistema pueden contactar directamente con su fundador
+y coordinador.
+
+**Paulo Henrique do Espírito Santo Silva**
+
+- Correo electrónico: [phessilva@gmail.com](mailto:phessilva@gmail.com)
+- [Perfil profesional en LinkedIn](https://www.linkedin.com/in/paulo-henrique-80477644/)
+
+La dirección de correo electrónico indicada está destinada
+a las comunicaciones institucionales y es distinta de la
+utilizada como clave Pix para donaciones.
+
 ## 6. Transparencia, privacidad e independencia
 
 En esta etapa inicial, las aportaciones financieras se reciben a través de la cuenta bancaria personal del fundador, con el compromiso de mantener registros financieros separados de los ingresos y gastos asociados al ecosistema.
