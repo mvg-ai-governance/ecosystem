@@ -505,6 +505,19 @@ Independientemente de tu formación profesional o ubicación geográfica, tu exp
 
 **[Conoce la organización del ecosistema en GitHub](https://github.com/mvg-ai-governance)**
 
+## 13. Contacto para colaboración y cooperación
+
+Profesionales, investigadores, instituciones educativas
+y demás personas interesadas en presentar propuestas
+de colaboración, cooperación institucional o participación
+en las iniciativas del ecosistema pueden contactar
+directamente con su fundador y coordinador.
+
+**Paulo Henrique do Espírito Santo Silva**
+
+- Correo electrónico: [phessilva@gmail.com](mailto:phessilva@gmail.com)
+- [Perfil profesional en LinkedIn](https://www.linkedin.com/in/paulo-henrique-80477644/)
+
 ---
 
 **La gobernanza de agentes de inteligencia artificial es un desafío colectivo. Su evolución depende de la capacidad de compartir conocimientos, integrar competencias y construir soluciones que preserven la responsabilidad humana e institucional.**
