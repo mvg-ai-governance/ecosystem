@@ -233,6 +233,22 @@ Cada projeto poderá possuir:
 
 Os compromissos de execução serão estabelecidos de acordo com as condições específicas de cada iniciativa e a disponibilidade efetiva dos recursos financeiros necessários.
 
+### 6.7. Contato para patrocínios e financiamentos
+
+Empresas, governos, fundações, instituições financeiras
+e demais organizações interessadas em patrocinar ou
+financiar o ecossistema poderão entrar em contato
+diretamente com seu fundador e coordenador.
+
+**Paulo Henrique do Espírito Santo Silva**
+
+- E-mail: [phessilva@gmail.com](mailto:phessilva@gmail.com)
+- [Perfil profissional no LinkedIn](https://www.linkedin.com/in/paulo-henrique-80477644/)
+
+O endereço de e-mail acima destina-se às comunicações
+institucionais e é distinto daquele utilizado como
+chave Pix para doações.
+
 ## 7. Sustentabilidade operacional
 
 A sustentabilidade operacional constitui uma condição indispensável à continuidade do Ecossistema MVG Governança de Agentes de IA.
