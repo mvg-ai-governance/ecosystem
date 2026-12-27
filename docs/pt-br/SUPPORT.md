@@ -59,7 +59,7 @@ O endereço de e-mail informado destina-se exclusivamente à utilização como c
 
 ### 2.1. Doações internacionais por meio da Wise
 
-2.1. Doadores residentes fora do Brasil poderão utilizar a plataforma Wise para realizar transferências internacionais com conversão de moeda estrangeira para reais (BRL) e, quando essa modalidade estiver disponível no país de origem, liquidação por meio do Pix.
+Doadores residentes fora do Brasil poderão utilizar a plataforma Wise para realizar transferências internacionais com conversão de moeda estrangeira para reais (BRL) e, quando essa modalidade estiver disponível no país de origem, liquidação por meio do Pix.
 
 Dados para transferência via Pix:
 
