@@ -52,6 +52,17 @@ Founder and author of the MVG AI Agent Governance Methodology.
 - [Professional portfolio - P2 Consultoria Brasil](https://www.p2consultoria.com.br/)
 - [Academia.edu](https://independentresearcher.academia.edu/PAULOHENRIQUE)
 
+## Institutional Contact
+
+For sponsorship, funding, institutional partnerships,
+cooperation or professional collaboration proposals,
+please contact the founder of the ecosystem directly.
+
+**Paulo Henrique do Espírito Santo Silva**
+
+- Email: [phessilva@gmail.com](mailto:phessilva@gmail.com)
+- [Professional LinkedIn Profile](https://www.linkedin.com/in/paulo-henrique-80477644/)
+
 ## Institutional Profile
 
 [MVG AI Agent Governance Ecosystem](https://github.com/mvg-ai-governance)
@@ -60,4 +71,4 @@ Founder and author of the MVG AI Agent Governance Methodology.
 
 **Autonomy without chaos.**
 
-João Pessoa — Paraíba — Brazil
+João Pessoa - Paraíba - Brazil
