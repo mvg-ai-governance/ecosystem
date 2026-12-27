@@ -142,6 +142,21 @@ The scope, budget, deliverables, responsibilities, and recognition arrangements 
 
 Project implementation will depend on the effective availability of the required financial resources.
 
+### 5.1. Contact for Sponsorship and Funding
+
+Businesses, governments, foundations, financial institutions,
+and other organizations interested in sponsoring or funding
+the ecosystem may contact its founder and coordinator directly.
+
+**Paulo Henrique do Espírito Santo Silva**
+
+- Email: [phessilva@gmail.com](mailto:phessilva@gmail.com)
+- [Professional LinkedIn Profile](https://www.linkedin.com/in/paulo-henrique-80477644/)
+
+The email address above is intended for institutional
+communications and is separate from the email address
+used as the Pix donation key.
+
 ## 6. Transparency, privacy, and independence
 
 At this initial stage, financial contributions are received through the founder's personal bank account, with a commitment to maintaining separate financial records for income and expenses associated with the ecosystem.
